@@ -1,0 +1,26 @@
+{
+  "id": "./",
+  "name": "Agenda",
+  "short_name": "Agenda",
+  "description": "Persoonlijke agenda met rooster, gedeelde agenda's en Google Agenda-import",
+  "lang": "nl",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#f8f9fa",
+  "theme_color": "#1a73e8",
+  "categories": ["productivity"],
+  "icons": [
+    { "src": "icons/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "icons/icon-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ],
+  "shortcuts": [
+    { "name": "Nieuwe afspraak", "short_name": "Nieuw", "description": "Direct een nieuwe afspraak toevoegen", "url": "./?action=new",
+      "icons": [{ "src": "icons/icon-192.png", "sizes": "192x192", "type": "image/png" }] },
+    { "name": "Vandaag", "short_name": "Vandaag", "description": "Ga naar de dagweergave van vandaag", "url": "./?view=day",
+      "icons": [{ "src": "icons/icon-192.png", "sizes": "192x192", "type": "image/png" }] },
+    { "name": "Rooster", "short_name": "Rooster", "description": "Open het trainingsrooster", "url": "./?view=rooster",
+      "icons": [{ "src": "icons/icon-192.png", "sizes": "192x192", "type": "image/png" }] }
+  ]
+}
